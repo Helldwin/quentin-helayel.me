@@ -1,548 +1,483 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="fr-FR">
-
+<html lang="fr" data-status="busy">
 <head>
-  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-  <meta name="Quentin HELAYEL" content="Portfolio" />
-
-  <!-- Stylesheets
-      ============================================= -->
-  <link
-    href="https://fonts.googleapis.com/css?family=Lato:300,400,400i,700|Poppins:300,400,500,600,700|PT+Serif:400,400i&display=swap"
-    rel="stylesheet" type="text/css" />
-  <link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
-  <link rel="stylesheet" href="style.css" type="text/css" />
-  <link rel="stylesheet" href="css/swiper.css" type="text/css" />
-  <link rel="stylesheet" href="css/dark.css" type="text/css" />
-  <link rel="stylesheet" href="css/font-icons.css" type="text/css" />
-  <link rel="stylesheet" href="css/animate.css" type="text/css" />
-  <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
-  <link rel="stylesheet" href="css/custom.css" type="text/css" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <!-- Document Title
-      ============================================= -->
-  <title>Quentin HELAYEL | Profil</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quentin Helayel · Développeur full-stack .NET</title>
+  <meta name="description" content="Développeur full-stack .NET, mobile (MAUI) et web à Montpellier. Plus de 5 ans d'expérience sur des applications métier : ERP, WMS, mobile terrain.">
+  <meta name="author" content="Quentin Helayel">
+  <link rel="canonical" href="https://quentin-helayel.me/">
+  <link rel="alternate" hreflang="fr" href="https://quentin-helayel.me/">
+  <link rel="alternate" hreflang="en" href="https://quentin-helayel.me/en/">
+  <link rel="alternate" hreflang="x-default" href="https://quentin-helayel.me/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://quentin-helayel.me/">
+  <meta property="og:site_name" content="Quentin Helayel">
+  <meta property="og:title" content="Quentin Helayel · Développeur full-stack .NET">
+  <meta property="og:description" content="Applications métier, ERP, mobile terrain. Montpellier.">
+  <meta property="og:image" content="https://quentin-helayel.me/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quentin Helayel, développeur full-stack .NET à Montpellier">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f6f7f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0e0f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Quentin Helayel",
+    "url": "https://quentin-helayel.me/",
+    "image": "https://quentin-helayel.me/assets/img/quentin.webp",
+    "jobTitle": "Développeur full-stack .NET",
+    "address": { "@type": "PostalAddress", "addressLocality": "Montpellier", "addressCountry": "FR" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT de Montpellier-Sète" },
+    "knowsAbout": ["C#", ".NET", ".NET MAUI", "Blazor", "WPF", "VB.NET", "SQL Server", "TypeScript", "JavaScript", "ERP", "WMS"],
+    "sameAs": ["https://www.linkedin.com/in/quentin-helayel/", "https://github.com/Helldwin"]
+  }
+  </script>
 </head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
 
-<body class="stretched">
-
-  <!-- Document Wrapper
-      ============================================= -->
-  <div id="wrapper" class="clearfix">
-
-    <!-- Header
-          ============================================= -->
-    <header id="header" class="full-header transparent-header" data-sticky-class="not-dark">
-      <div id="header-wrap">
-        <div class="container">
-          <div class="header-row">
-
-            <!-- Logo
-                          ============================================= -->
-            <div id="logo"> <a href="index.html" class="standard-logo" data-dark-logo="images/logo-dark.png"><img
-                  src="images/logo.png" alt="Canvas Logo"></a> <a href="index.html" class="retina-logo"
-                data-dark-logo="images/logo-dark@2x.png"><img src="images/logo@2x.png" alt="Canvas Logo"></a> </div>
-            <!-- #logo end -->
-
-            <div id="primary-menu-trigger">
-              <svg class="svg-trigger" viewBox="0 0 100 100">
-                <path
-                  d="m 30,33 h 40 c 3.722839,0 7.5,3.126468 7.5,8.578427 0,5.451959 -2.727029,8.421573 -7.5,8.421573 h -20">
-                </path>
-                <path d="m 30,50 h 40"></path>
-                <path
-                  d="m 70,67 h -40 c 0,0 -7.5,-0.802118 -7.5,-8.365747 0,-7.563629 7.5,-8.634253 7.5,-8.634253 h 20">
-                </path>
-              </svg>
-            </div>
-
-            <!-- Primary Navigation
-                          ============================================= -->
-
-            <nav class="primary-menu">
-              <ul class="menu-container">
-                <li class="menu-item"> <a class="menu-link" href="index.html">
-                    <div><i class="icon-house-user"></i>> Accueil</div>
-                  </a> </li>
-                <li class="menu-item"> <a class="menu-link" href="projets.html">
-                    <div><i class="icon-project-diagram"></i>Projets</div>
-                  </a> </li>
-                <li class="menu-item"> <a class="menu-link" href="magic.html">
-                    <div><i class="icon-magic"></i>Magie</div>
-                  </a> </li>
-              </ul>
-            </nav>
-
-            <!-- #primary-menu end -->
-
-          </div>
-        </div>
-      </div>
-      <div class="header-wrap-clone"></div>
-    </header>
-    <!-- #header end -->
-
-    <!-- Content
-          ============================================= -->
-    <section id="content">
-      <div class="content-wrap">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-5 offset-md-7 clearfix offset-xl-0">
-              <div class="heading-block">
-                <h2 class="font-secondary">A propos de moi.</h2>
-                <span>Agé de <strong>26 ans</strong>, je suis à la recherche d'un poste de Développeur sur Montpellier.
-                  <br>
-                  En dehors du travail je suis président d'une <a href="https://www.2gether-asso.fr">association</a>
-                  aidant les jeunes à sortir de l'isolement social et je fais de la <a href="magic.html">magie</a> !
-                  <br>
-                  Je suis disponible pour toutes informations complémentaires par mail ou sur mon <a
-                    href="https://www.linkedin.com/in/quentin-helayel/">Linkedin</a>.</span>
-              </div>
-              <table class="table">
-                <tbody>
-                  <tr>
-                    <td class="border-top-0"><strong>Nom :</strong></td>
-                    <td class="border-top-0">Quentin HELAYEL</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Date de Naissance:</strong></td>
-                    <td>12 Octobre 1999&nbsp;</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Mail:</strong></td>
-                    <td>quentin.helayel@laposte.net</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="col-md-5 col-xl-7">
-              <div class="position-relative overflow-hidden"> <img src="images/photoCV.jpg" alt="Me" class="img-fluid"
-                data-animate="fadeInUp" data-delay="25"> </div>
-              </div>
-            </div>
-            <div class="row" style="place-self: center;margin-bottom: 15px;">
-              <a href="https://drive.google.com/file/d/1_m-cgxCi03Luk5mHN_TuZBayvRcykY_t/view"
-                class="button button-large button-border button-black button-dark ml-0"><i
-                  class="icon-line-cloud-download"></i> Télécharger le CV</a>
-            </div>
-          </div>
-        <div class="section my-0">
-          <div class="container">
-            <div class="heading-block center border-bottom-0">
-              <h2>Expertise Technique</h2>
-              <span>Ma stack technologique et mes outils de développement</span>
-            </div>
-
-            <div class="row col-mb-50">
-              <div class="col-lg-4 col-md-6">
-                <div class="feature-box fbox-outline fbox-dark fbox-effect">
-                  <div class="fbox-icon">
-                    <i class="icon-stackoverflow"></i>
-                  </div>
-                  <div class="fbox-content">
-                    <h3>Architecture & Mobile</h3>
-                    <div class="mt-3">
-                      <span class="badge badge-dark">.NET MAUI</span>
-                      <span class="badge badge-dark">C#</span>
-                      <span class="badge badge-dark">Blazor</span>
-                      <span class="badge badge-dark">ASP.NET</span>
-                      <span class="badge badge-dark">WPF</span>
-                      <span class="badge badge-dark">Java JEE</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6">
-                <div class="feature-box fbox-outline fbox-dark fbox-effect">
-                  <div class="fbox-icon">
-                    <i class="icon-line-globe"></i>
-                  </div>
-                  <div class="fbox-content">
-                    <h3>Web Development</h3>
-                    <div class="mt-3">
-                      <span class="badge badge-primary">Angular</span>
-                      <span class="badge badge-primary">Astro</span>
-                      <span class="badge badge-primary">Symfony</span>
-                      <span class="badge badge-primary">TypeScript</span>
-                      <span class="badge badge-primary">PHP</span>
-                      <span class="badge badge-primary">jQuery</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6">
-                <div class="feature-box fbox-outline fbox-dark fbox-effect">
-                  <div class="fbox-icon">
-                    <i class="icon-database"></i>
-                  </div>
-                  <div class="fbox-content">
-                    <h3>Data & Backend</h3>
-                    <div class="mt-3">
-                      <span class="badge badge-success">SQL Server</span>
-                      <span class="badge badge-success">MySQL</span>
-                      <span class="badge badge-success">Oracle</span>
-                      <span class="badge badge-success">NoSQL</span>
-                      <span class="badge badge-success">REST / SOAP</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6">
-                <div class="feature-box fbox-outline fbox-dark fbox-effect">
-                  <div class="fbox-icon">
-                    <i class="icon-line-check-square"></i>
-                  </div>
-                  <div class="fbox-content">
-                    <h3>Analyse & Systèmes</h3>
-                    <div class="mt-3">
-                      <span class="badge badge-info">UML</span>
-                      <span class="badge badge-info">MERISE 2</span>
-                      <span class="badge badge-info">WinDesign</span>
-                      <span class="badge badge-info">Linux</span>
-                      <span class="badge badge-info">Git</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6">
-                <div class="feature-box fbox-outline fbox-dark fbox-effect">
-                  <div class="fbox-icon">
-                    <i class="icon-line2-layers"></i>
-                  </div>
-                  <div class="fbox-content">
-                    <h3>Design & Suite Adobe</h3>
-                    <div class="mt-3">
-                      <span class="badge badge-warning">Davinci Resolve</span>
-                      <span class="badge badge-warning">Photoshop</span>
-                      <span class="badge badge-warning">Première Pro</span>
-                      <span class="badge badge-warning">Audition</span>
-                      <span class="badge badge-warning">Pack Office</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="divider divider-sm divider-center"><i class="icon-line2-briefcase"></i></div>
-         <section id="section-experience" class="section bg-transparent my-0">
-          <div class="container">
-
-            <div class="heading-block center">
-              <h2>Expériences Professionnelles</h2>
-              <span>Mon parcours de développeur, de mes premiers stages à aujourd'hui.</span>
-            </div>
-
-            <div class="row justify-content-center">
-              <div class="col-lg-10">
-                <div class="timeline-container">
-
-                  <!-- 1. Fluff Event -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-info"><i class="icon-line2-users"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">Fluff Event</h4>
-                          <span class="badge badge-info px-3 py-2">Avril 2026 - Aujourd'hui</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur FullStack (Bénévolat - Montpellier)</h5>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Développement et maintenance de l'existant pour les prochains évènements caritatifs.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">FullStack</span>
-                          <span class="badge badge-light border mr-2 mb-2">Web</span>
-                          <span class="badge badge-light border mr-2 mb-2">Maintenance</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 2. Homeperf (Sapio) -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-primary"><i class="icon-briefcase"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">Homeperf (Sapio)</h4>
-                          <span class="badge badge-secondary px-3 py-2">Oct. 2023 - Avril 2026</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur FullStack et Mobile (CDI - Montpellier)</h5>
-                        <p class="mb-2 small text-muted">Membre clé de l'équipe IT sur l'écosystème PGI :</p>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Maintenance évolutive (TMA) sur les systèmes critiques.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Projets d'envergure : WMS, Facturation, Rappel de Lot.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Lead technique sur <strong>Pégase</strong> (Solution Mobile stratégique OTC).</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">PGI / ERP</span>
-                          <span class="badge badge-light border mr-2 mb-2">Mobile (OTC)</span>
-                          <span class="badge badge-light border mr-2 mb-2">WMS</span>
-                          <span class="badge badge-light border mr-2 mb-2">Facturation</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 3. 2GETHER -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-info"><i class="icon-line2-users"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">2GETHER</h4>
-                          <span class="badge badge-info px-3 py-2">Juin 2022 - Aujourd'hui</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur FullStack (Bénévolat - Montpellier)</h5>
-                        <p class="mb-2 small text-muted">Développement de l'écosystème digital pour l'association :</p>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Création et déploiement du Hub et des API de la plateforme.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Développement d'un Bot Discord et d'outils multi-plateformes.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">Hub</span>
-                          <span class="badge badge-light border mr-2 mb-2">API</span>
-                          <span class="badge badge-light border mr-2 mb-2">Bot Discord</span>
-                          <span class="badge badge-light border mr-2 mb-2">Multi-plateformes</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 4. ALX Technologies -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-dark"><i class="icon-code"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">ALX Technologies</h4>
-                          <span class="badge badge-light border px-3 py-2">Mars 2021 - Juin 2022</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur .NET/Blazor (CDI - Le Millénaire)</h5>
-                        <p class="mb-2 small text-muted">Intégré au Bureau d'études pour l'évolution de LVNET :</p>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Maintenance et ajout de fonctionnalités sur l'existant.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Création d'applications <strong>from scratch</strong> pour des besoins spécifiques.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">.NET</span>
-                          <span class="badge badge-light border mr-2 mb-2">Blazor</span>
-                          <span class="badge badge-light border mr-2 mb-2">From Scratch</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 5. EcoStaff (SEPTEO) -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-secondary"><i class="icon-headset"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">EcoStaff (SEPTEO)</h4>
-                          <span class="badge badge-light border px-3 py-2">Mars - Juin 2020</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur C# (Stage Licence Pro - Lattes)</h5>
-                        <p class="mb-2 small text-muted">Conception d'une application de gestion de fichiers audio pour retranscription :</p>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Développement de l'application cliente lourde en <strong>C# / UWP</strong>.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Interconnexion et intégration avec les API internes.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">C#</span>
-                          <span class="badge badge-light border mr-2 mb-2">UWP</span>
-                          <span class="badge badge-light border mr-2 mb-2">API</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 6. Waapi -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-secondary"><i class="icon-line-layout"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">Waapi</h4>
-                          <span class="badge badge-light border px-3 py-2">Fév. - Mars 2019</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur Web (Stage BTS - Montpellier)</h5>
-                        <p class="mb-2 small text-muted">Refonte complète de l'application d'e-conciergerie :</p>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Architecture Backend : PHP / <strong>Symfony</strong>.</li>
-                          <li><i class="icon-line-chevron-right text-primary"></i> Développement Frontend : <strong>Angular CLI</strong>.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">PHP</span>
-                          <span class="badge badge-light border mr-2 mb-2">Symfony</span>
-                          <span class="badge badge-light border mr-2 mb-2">Angular CLI</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- 7. Safti Pérols -->
-                  <div class="timeline-item" data-animate="fadeInUp">
-                    <div class="timeline-badge bg-secondary"><i class="icon-line-home"></i></div>
-                    <div class="timeline-content card shadow-sm border-0">
-                      <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-start mb-2">
-                          <h4 class="mb-0 text-dark">Safti Pérols</h4>
-                          <span class="badge badge-light border px-3 py-2">Juin 2018</span>
-                        </div>
-                        <h5 class="text-muted mb-3 font-italic">Développeur C# (Stage BTS - Pérols)</h5>
-                        <ul class="iconlist mb-3 small">
-                          <li><i class="icon-line-chevron-right text-primary"></i> Développement d'un outil d'estimation immobilière sous <strong>C# Windows Forms</strong>.</li>
-                        </ul>
-                        <div class="d-flex flex-wrap pt-2 border-top">
-                          <span class="badge badge-light border mr-2 mb-2">C#</span>
-                          <span class="badge badge-light border mr-2 mb-2">Windows Forms</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-          <div class="divider divider-sm divider-center"><i class="icon-graduation-cap"></i></div>
-          <div class="container">
-            <div class="heading-block center">
-              <h2>Formation & Diplômes</h2>
-              <span>Mon parcours académique et professionnel</span>
-            </div>
-
-            <div class="row col-mb-30">
-
-              <div class="col-md-6">
-                <div class="card h-100 border-0 shadow-sm custom-card border-top border-primary"
-                  style="border-top-width: 4px !important;">
-                  <div class="card-body p-4 text-center">
-                    <div class="i-rounded i-small bg-primary color mx-auto mb-3">
-                      <i class="icon-mobile"></i>
-                    </div>
-                    <div class="before-heading text-info font-weight-bold mb-1">2025 - Formation</div>
-                    <h4 class="mb-2">Développement .NET MAUI</h4>
-                    <p class="small text-muted mb-0">Expertise en création d'applications natives multiplateformes
-                      (iOS,
-                      Android,
-                      Windows, macOS).</p>
-                    <div class="mt-2">
-                      <span class="badge badge-light border text-smaller">XAML</span>
-                      <span class="badge badge-light border text-smaller">MVVM</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="card h-100 border-0 shadow-sm custom-card border-top border-primary"
-                  style="border-top-width: 4px !important;">
-                  <div class="card-body p-4 text-center">
-                    <div class="i-rounded i-small bg-primary color mx-auto mb-3">
-                      <i class="icon-google"></i>
-                    </div>
-                    <div class="before-heading text-info font-weight-bold mb-1">2020 - Formation</div>
-                    <h4 class="mb-2">Fondamentaux du marketing numérique</h4>
-                    <p class="small text-muted mb-0">Certifié par Google (ID: WKL K6J TA8)</p>
-                    <div class="mt-2">
-                      <span class="badge badge-light border text-smaller">SEO</span>
-                      <span class="badge badge-light border text-smaller">SEA</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm custom-card">
-                  <div class="card-body p-4 text-center">
-                    <div class="i-rounded i-small bg-primary color mx-auto mb-3">
-                      <i class="icon-graduation-cap"></i>
-                    </div>
-                    <div class="before-heading text-primary font-weight-bold mb-1">2019 - 2020</div>
-                    <h4 class="mb-2">Licence Pro ACPI</h4>
-                    <p class="small text-muted mb-0">Assistant Chef de Projet Informatique<br><strong>Niveau 6 (Bac
-                        +3)</strong>
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm custom-card">
-                  <div class="card-body p-4 text-center">
-                    <div class="i-rounded i-small bg-primary color mx-auto mb-3">
-                      <i class="icon-code"></i>
-                    </div>
-                    <div class="before-heading text-muted font-weight-bold mb-1">2017 - 2019</div>
-                    <h4 class="mb-2">BTS SIO (SLAM)</h4>
-                    <p class="small text-muted mb-0">Services Informatiques aux Organisations, option Solutions
-                      Logicielles.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm custom-card">
-                  <div class="card-body p-4 text-center">
-                    <div class="i-rounded i-small bg-primary color mx-auto mb-3">
-                      <i class="icon-line-monitor"></i>
-                    </div>
-                    <div class="before-heading text-muted font-weight-bold mb-1">2014 - 2017</div>
-                    <h4 class="mb-2">BAC & BEP SEN</h4>
-                    <p class="small text-muted mb-0">Systèmes Électroniques et Numériques.<br>Mention Très Bien.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-  </div>
-  </section>
-  <!-- #content end -->
-
-  <footer>
-    <!-- Copyrights
-              ============================================= -->
-    <div id="copyrights">
-      <div class="container">
-        <div class="row col-mb-30">
-          <div class="col-md-6 text-center text-md-left"> Copyrights 2020 - 2026 © Quentin HELAYEL. Tout droits
-            réservés.<br>
-          </div>
-          <div class="col-md-6 text-center text-md-right">
-            <div class="clear"></div>
-            <i class="icon-envelope2"></i> quentin.helayel@laposte.net
-          </div>
-        </div>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="bar">
+        <a class="brand" href="./"><span class="brand-mark">QH</span><span class="brand-name">Quentin Helayel</span></a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="#projets">Projets</a>
+          <a href="#parcours" class="hide-sm">Parcours</a>
+          <a href="#competences" class="hide-sm">Compétences</a>
+          <a href="magic.html" class="hide-sm">Magie</a>
+          <a href="en/" class="lang" hreflang="en" lang="en" aria-label="English version">EN</a>
+          <a class="btn btn--primary btn--sm" href="#contact">Me contacter</a>
+        </nav>
       </div>
     </div>
-    <!-- #copyrights end -->
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Accroche ============ -->
+    <section class="hero">
+      <div class="wrap bento">
+
+        <div class="tile tile--intro">
+          <div>
+            <span class="pill"><span class="dot"></span><span data-status-label>En poste chez Orion Système</span></span>
+            <h1>Quentin Helayel<span class="role">Développeur full-stack <b>.NET</b></span></h1>
+            <p class="pitch">
+              Plus de 5 ans à concevoir des <strong>applications métier</strong> : ERP, WMS, facturation,
+              et une app mobile terrain que j'ai <strong>reprise et portée seul</strong>.
+              C#, .NET MAUI, Blazor, et le web quand il le faut.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="assets/cv/cv-quentin-helayel.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+              Télécharger le CV
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/quentin-helayel/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn" href="https://github.com/Helldwin" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <figure class="tile tile--photo">
+          <img src="assets/img/quentin.webp" width="900" height="1107" alt="Portrait de Quentin Helayel">
+          <figcaption class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Montpellier
+          </figcaption>
+        </figure>
+
+        <div class="tile tile--status">
+          <span class="tile-label">En bref</span>
+          <ul class="facts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg><span data-when="open">Cherche un poste de développeur</span><span data-when="employed">Développeur chez <span data-company>Orion Système</span></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Basé à Montpellier</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Bac +3, licence pro ACPI</li>
+          </ul>
+        </div>
+
+        <div class="tile tile--stats">
+          <span class="tile-label">En chiffres</span>
+          <div class="stats">
+            <div class="stat"><b>5+</b><span>ans d'expérience</span></div>
+            <div class="stat"><b data-count="projects">34</b><span>projets pro et perso</span></div>
+            <div class="stat"><b data-count="live">14</b><span>en ligne, testables</span></div>
+          </div>
+        </div>
+
+        <div class="tile tile--stack">
+          <span class="tile-label">Stack principale</span>
+          <ul class="chips">
+            <li>C#</li><li>.NET MAUI</li><li>Blazor</li><li>ASP.NET</li><li>WPF</li><li>VB.NET</li><li>SQL Server</li><li>TypeScript</li>
+          </ul>
+        </div>
+
+        <dl class="tile seeking" data-when="open">
+          <span class="tile-label">Ce que je cherche</span>
+          <div><dt>Poste</dt><dd>Développeur full-stack .NET ou mobile</dd></div>
+          <div><dt>Contrat</dt><dd>CDI</dd></div>
+          <div><dt>Lieu</dt><dd>Montpellier et alentours</dd></div>
+          <div><dt>Domaines</dt><dd>Applications métier, ERP, mobile terrain</dd></div>
+        </dl>
+
+      </div>
+    </section>
+
+    <!-- ============ Projets phares ============ -->
+    <section id="projets" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Projets phares</span>
+            <h2>Ce que j'ai construit</h2>
+          </div>
+          <p>Une sélection de projets pro et associatifs. La liste complète suit juste en dessous.</p>
+        </div>
+
+        <div class="featured">
+          <article class="feature" style="--fv:#0b7d6f">
+            <div class="feature-visual"><span class="glyph" aria-hidden="true">Pg</span><span class="platform">Android · Zebra</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>Pégase</h3><span class="badge">Homeperf · 2025</span></div>
+              <p>Version mobile du PGI pour les terminaux Zebra utilisés sur le terrain : une solution stratégique pour l'activité OTC.</p>
+              <p class="role"><b>Rôle</b> · Seul développeur, reprise du projet de 2 prestataires externes</p>
+              <div class="metrics"><div><b>~300</b><span>utilisateurs sur 20 sites : infirmiers, coordinateurs, magasiniers</span></div><div><b>2 min</b><span>pour un dossier patient complet et conforme</span></div></div>
+              <div class="foot"><ul class="chips chips--sm"><li>C#</li><li>.NET MAUI</li><li>Android</li></ul></div>
+            </div>
+          </article>
+
+          <article class="feature" style="--fv:#3b5bdb">
+            <div class="feature-visual"><span class="glyph" aria-hidden="true">PGI</span><span class="platform">Desktop · ERP</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>PGI Homeperf</h3><span class="badge">2023 · 2026</span></div>
+              <p>Évolution d'un ERP critique : WMS, facturation, rappel de lot, gestion de stock, dossiers patients et ordonnances.</p>
+              <p class="role"><b>Rôle</b> · Développeur full-stack, TMA et projets</p>
+              <div class="metrics"><div><b>500</b><span>utilisateurs internes</span></div><div><b>20 min</b><span>pour finaliser 80 % d'un rappel de lot</span></div></div>
+              <div class="foot"><ul class="chips chips--sm"><li>VB.NET</li><li>XAML</li><li>SQL Server</li></ul></div>
+            </div>
+          </article>
+
+          <article class="feature" style="--fv:#c2410c">
+            <div class="feature-visual feature-visual--shot"><img src="assets/img/projets/2gatcha.webp" width="1080" height="675" alt="Page d'accueil de 2Gatcha" loading="lazy"><span class="platform">Web · API · Docker</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>2Gatcha</h3><span class="badge">2GETHER · 2026</span></div>
+              <p>Jeu de cartes à collectionner de l'association : les créations des membres deviennent des cartes à ouvrir en boosters, échanger et utiliser dans des mini-jeux.</p>
+              <p class="role"><b>Rôle</b> · Conception et développement full-stack</p>
+              <div class="metrics"><div><b>14</b><span>joueurs actifs</span></div><div><b>64</b><span>membres dans la communauté</span></div></div>
+              <div class="foot"><ul class="chips chips--sm"><li>Node.js</li><li>Docker</li><li>SQLite</li><li>OAuth Discord</li></ul><div class="links"><a class="link-arrow" href="https://gatcha.2gether-asso.fr" target="_blank" rel="noopener">Voir en ligne <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="link-arrow" href="https://github.com/2gether-asso/2Gatcha" target="_blank" rel="noopener">Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+            </div>
+          </article>
+
+          <article class="feature" style="--fv:#a21caf">
+            <div class="feature-visual feature-visual--shot"><img src="assets/img/projets/iris.webp" width="1080" height="675" alt="Accueil du portail I.R.I.S." loading="lazy"><span class="platform">Web · chiffrement</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>I.R.I.S.</h3><span class="badge">Perso · 2026</span></div>
+              <p>Portail de campagne de jeu de rôle : chaque joueur déchiffre ses propres documents avec son code agent, cartes avec brouillard de guerre, terminal de session temps réel entre MJ et joueurs.</p>
+              <p class="role"><b>Rôle</b> · Conception et développement</p>
+              <div class="foot"><ul class="chips chips--sm"><li>JavaScript</li><li>Web Crypto</li><li>Temps réel</li></ul><div class="links"><a class="link-arrow" href="https://helldwin.github.io/DocReader/" target="_blank" rel="noopener">Voir en ligne <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="link-arrow" href="https://github.com/Helldwin/DocReader" target="_blank" rel="noopener">Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+            </div>
+          </article>
+
+          <article class="feature" style="--fv:#0369a1">
+            <div class="feature-visual feature-visual--shot"><img src="assets/img/projets/romet.webp" width="1080" height="675" alt="Création d'une partie sur Romet" loading="lazy"><span class="platform">Web · multijoueur</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>Romet</h3><span class="badge">Perso · 2026</span></div>
+              <p>Jeux de soirée multijoueurs dans le navigateur (dessin, quiz, imposteur, Wordle…) en pair-à-pair, avec un lobby que l'on rejoint par QR code.</p>
+              <p class="role"><b>Rôle</b> · Conception et développement</p>
+              <div class="foot"><ul class="chips chips--sm"><li>JavaScript</li><li>Vite</li><li>WebRTC</li><li>Vitest</li></ul><div class="links"><a class="link-arrow" href="https://romet.helldwin.me" target="_blank" rel="noopener">Voir en ligne <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="link-arrow" href="https://github.com/Helldwin/Romet" target="_blank" rel="noopener">Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+            </div>
+          </article>
+
+          <article class="feature" style="--fv:#ca8a04">
+            <div class="feature-visual feature-visual--shot"><img src="assets/img/projets/mytcgp.webp" width="1080" height="675" alt="Tableau de collection de MyTCGP" loading="lazy"><span class="platform">Web · sans serveur</span></div>
+            <div class="feature-body">
+              <div class="top"><h3>MyTCGP</h3><span class="badge">Perso · 2026</span></div>
+              <p>Gestion de collection Pokémon TCG Pocket : calculateur de boosters basé sur les taux réels, exports en image, synchro entre appareils par lien compressé et QR code.</p>
+              <p class="role"><b>Rôle</b> · Conception et développement</p>
+              <div class="foot"><ul class="chips chips--sm"><li>JavaScript</li><li>localStorage</li><li>QR code</li></ul><div class="links"><a class="link-arrow" href="https://helldwin.github.io/MyTCGP/" target="_blank" rel="noopener">Voir en ligne <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="link-arrow" href="https://github.com/Helldwin/MyTCGP" target="_blank" rel="noopener">Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Parcours ============ -->
+    <section id="parcours" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Parcours</span>
+            <h2>Expériences</h2>
+          </div>
+          <p>Du premier stage en BTS au poste actuel, avec du bénévolat technique en parallèle.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="job job--current">
+            <span class="job-logo" aria-hidden="true">OS</span>
+            <div>
+              <h3>Orion Système</h3>
+              <p class="role">Développeur · Montpellier</p>
+            </div>
+            <span class="when">2026 · auj.</span>
+          </li>
+
+          <li class="job">
+            <span class="job-logo" aria-hidden="true">HP</span>
+            <div>
+              <h3>Homeperf (Sapio)</h3>
+              <p class="role">Développeur full-stack &amp; mobile · Portage Hays puis CDI · Montpellier</p>
+              <ul>
+                <li>Reprise seul de <strong>Pégase</strong>, l'application mobile laissée par 2 prestataires externes, juste après ma formation MAUI et dans des délais très courts.</li>
+                <li>Pégase, utilisé par <strong>près de 300 personnes sur 20 sites</strong> (infirmiers, coordinateurs, magasiniers) : un dossier patient complet et conforme en <strong>2 minutes</strong>, au lieu d'allers-retours constants.</li>
+                <li>PGI utilisé par <strong>500 personnes</strong> en interne : WMS, facturation, rappel de lot. Grâce à la centralisation, un rappel de lot est finalisé à 80 % en <strong>20 minutes</strong>.</li>
+                <li>Maintenance évolutive (TMA) sur des systèmes critiques.</li>
+              </ul>
+              <ul class="chips chips--sm"><li>.NET MAUI</li><li>VB.NET</li><li>XAML</li><li>ERP</li></ul>
+            </div>
+            <span class="when">2023 · 2026</span>
+          </li>
+
+          <li class="job">
+            <span class="job-logo" aria-hidden="true">ALX</span>
+            <div>
+              <h3>ALX Technologies</h3>
+              <p class="role">Développeur .NET / Blazor · CDI · Le Millénaire</p>
+              <ul>
+                <li>Évolution de <strong>LVNET</strong> au bureau d'études : maintenance et nouvelles fonctionnalités.</li>
+                <li><strong>7 applications</strong> livrées from scratch : gestion de flotte, synchronisation de données, communication avec des automates.</li>
+                <li>Logiciels déployés dans des stations-service de <strong>toute la France, Corse comprise</strong>.</li>
+              </ul>
+              <ul class="chips chips--sm"><li>C#</li><li>Blazor</li><li>WPF</li><li>VB.NET</li></ul>
+            </div>
+            <span class="when">2021 · 2022</span>
+          </li>
+
+          <li class="job job--current">
+            <span class="job-logo" aria-hidden="true">2G</span>
+            <div>
+              <h3>2GETHER</h3>
+              <p class="role">Président &amp; développeur full-stack · Bénévolat</p>
+              <ul>
+                <li>Site vitrine et application web (Astro), API (PHP), bot Discord (JavaScript), outils pour les membres.</li>
+                <li>Une communauté de <strong>64 membres</strong>, dont 14 joueurs actifs sur 2Gatcha.</li>
+              </ul>
+              <ul class="chips chips--sm"><li>Astro</li><li>PHP</li><li>JavaScript</li></ul>
+            </div>
+            <span class="when">2022 · auj.</span>
+          </li>
+
+          <li class="job job--current">
+            <span class="job-logo" aria-hidden="true">FE</span>
+            <div>
+              <h3>Fluff Event</h3>
+              <p class="role">Développeur full-stack · Bénévolat</p>
+              <ul>
+                <li>Développement et maintenance des outils d'un évènement caritatif d'une centaine de participants.</li>
+                <li><strong>101 028 €</strong> récoltés lors de la dernière édition.</li>
+              </ul>
+            </div>
+            <span class="when">2026 · auj.</span>
+          </li>
+
+          <li class="job">
+            <span class="job-logo" aria-hidden="true">ES</span>
+            <div>
+              <h3>EcoStaff (Septeo)</h3>
+              <p class="role">Développeur C# · Stage licence pro · Lattes</p>
+              <ul><li>Application <strong>C# / UWP</strong> d'envoi de fichiers audio pour retranscription, connectée aux API internes.</li></ul>
+            </div>
+            <span class="when">2020</span>
+          </li>
+
+          <li class="job">
+            <span class="job-logo" aria-hidden="true">W</span>
+            <div>
+              <h3>Waapi</h3>
+              <p class="role">Développeur web · Stage BTS · Montpellier</p>
+              <ul><li>Refonte de l'application d'e-conciergerie : <strong>Symfony</strong> et <strong>Angular</strong>.</li></ul>
+            </div>
+            <span class="when">2019</span>
+          </li>
+
+          <li class="job">
+            <span class="job-logo" aria-hidden="true">S</span>
+            <div>
+              <h3>Safti Pérols</h3>
+              <p class="role">Développeur C# · Stage BTS · Pérols</p>
+              <ul><li>Outil d'estimation immobilière en <strong>C# WinForms</strong>.</li></ul>
+            </div>
+            <span class="when">2018</span>
+          </li>
+        </ol>
+
+        <figure class="card reco">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.6 6C6.5 7.4 4.5 10 4.5 13.3c0 2.6 1.6 4.4 3.8 4.4 1.9 0 3.3-1.4 3.3-3.2 0-1.8-1.3-3-3-3-.3 0-.6 0-.8.1.4-1.6 1.8-3 3.6-3.9L9.6 6zm9 0c-3.1 1.4-5.1 4-5.1 7.3 0 2.6 1.6 4.4 3.8 4.4 1.9 0 3.3-1.4 3.3-3.2 0-1.8-1.3-3-3-3-.3 0-.6 0-.8.1.4-1.6 1.8-3 3.6-3.9L18.6 6z"/></svg>
+          <div>
+            <blockquote>« J'ai été impressionné de voir Quentin réaliser de sa propre initiative un relevé d'architecture d'un système hétérogène complexe auquel personne n'avait osé s'attaquer avant lui. »</blockquote>
+            <figcaption>J. M. · recommandation LinkedIn</figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Tous les projets ============ -->
+    <section id="tous-les-projets" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Archive</span>
+            <h2>Tous les projets</h2>
+          </div>
+          <p>Du plus récent au plus ancien, filtrables par technologie.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets">
+          <button type="button" data-filter="*" aria-pressed="true">Tous</button>
+          <button type="button" data-filter="dotnet" aria-pressed="false">.NET &amp; C#</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" data-filter="legacy" aria-pressed="false">VB.NET</button>
+        </div>
+
+        <ul class="plist">
+          <li class="prow" data-cat="web"><span class="date">09/2026</span><div><h3>2Gatcha <span class="badge badge--live">en cours</span></h3><div class="plinks"><a href="https://gatcha.2gether-asso.fr" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/2gether-asso/2Gatcha" target="_blank" rel="noopener">code ↗</a></div></div><p>Jeu de cartes à collectionner de 2GETHER : boosters, échanges, mini-jeux. API Node.js sous Docker.</p><ul class="chips chips--sm"><li>Node.js</li><li>Docker</li><li>SQLite</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">09/2026</span><div><h3>Romet</h3><div class="plinks"><a href="https://romet.helldwin.me" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/Romet" target="_blank" rel="noopener">code ↗</a></div></div><p>Jeux de soirée multijoueurs en pair-à-pair, lobby par QR code.</p><ul class="chips chips--sm"><li>Vite</li><li>WebRTC</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">08/2026</span><div><h3>MyTCGP</h3><div class="plinks"><a href="https://helldwin.github.io/MyTCGP/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/MyTCGP" target="_blank" rel="noopener">code ↗</a></div></div><p>Gestion de collection Pokémon TCG Pocket, synchro sans serveur.</p><ul class="chips chips--sm"><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">08/2026</span><div><h3>MCU Timeline</h3><div class="plinks"><a href="https://helldwin.github.io/MCUTimeline/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/MCUTimeline" target="_blank" rel="noopener">code ↗</a></div></div><p>Frise chronologique complète du MCU, avec un générateur de frise personnalisée.</p><ul class="chips chips--sm"><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">08/2026</span><div><h3>Grille2LaChance <span class="badge badge--live">en cours</span></h3></div><p>POC de la version en ligne du jeu 2GETHER, en temps réel.</p><ul class="chips chips--sm"><li>JavaScript</li><li>WebSocket</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">08/2026</span><div><h3>2GETOOLS</h3><div class="plinks"><a href="https://ressources.2gether-asso.fr" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/2gether-asso/2GETOOLS" target="_blank" rel="noopener">code ↗</a></div></div><p>Bibliothèque de ressources : oriente les membres de 2GETHER vers les structures adaptées.</p><ul class="chips chips--sm"><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">07/2026</span><div><h3>I.R.I.S. · Portail <span class="badge badge--live">en cours</span></h3><div class="plinks"><a href="https://helldwin.github.io/DocReader/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/DocReader" target="_blank" rel="noopener">code ↗</a></div></div><p>Portail de campagne JDR : documents chiffrés par joueur, cartes, terminal de session temps réel.</p><ul class="chips chips--sm"><li>JavaScript</li><li>Web Crypto</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">06/2026</span><div><h3>DossierDuMCU</h3><div class="plinks"><a href="https://helldwin.github.io/DossierDuMCU/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/DossierDuMCU" target="_blank" rel="noopener">code ↗</a></div></div><p>Site teaser pour une future série de vulgarisation YouTube.</p><ul class="chips chips--sm"><li>HTML</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">05/2026</span><div><h3>Kryptos</h3><div class="plinks"><a href="https://helldwin.github.io/Kryptos/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/Kryptos" target="_blank" rel="noopener">code ↗</a></div></div><p>Chiffrement et déchiffrement, identification automatique par analyse fréquentielle.</p><ul class="chips chips--sm"><li>HTML</li><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">05/2026</span><div><h3>Helldwin.me</h3><div class="plinks"><a href="https://helldwin.me" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/helldwin.me" target="_blank" rel="noopener">code ↗</a></div></div><p>Page de liens personnelle façon Linktree.</p><ul class="chips chips--sm"><li>HTML</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">04/2026</span><div><h3>2GELOGView</h3><div class="plinks"><a href="https://planning.2gether-asso.fr" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/2gether-asso/2GELOGView" target="_blank" rel="noopener">code ↗</a></div></div><p>Planning des évènements passés et à venir de 2GETHER.</p><ul class="chips chips--sm"><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">03/2026</span><div><h3>Meme-O-Matic</h3><div class="plinks"><a href="https://helldwin.github.io/Meme-O-Matic/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/Meme-O-Matic" target="_blank" rel="noopener">code ↗</a></div></div><p>Site de blagues entre amis.</p><ul class="chips chips--sm"><li>HTML</li><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">02/2026</span><div><h3>DrawScope <span class="badge badge--live">en cours</span></h3><div class="plinks"><a href="https://helldwin.github.io/DrawScope/" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/DrawScope" target="_blank" rel="noopener">code ↗</a></div></div><p>Analyse statistique des tirages du Loto : fréquences, écarts, simulation Monte Carlo.</p><ul class="chips chips--sm"><li>TypeScript</li><li>Python</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">02/2026</span><div><h3>Marvel TVA Web</h3></div><p>Refonte web de Marvel TVA App, avec de nombreuses fonctionnalités en plus.</p><ul class="chips chips--sm"><li>JavaScript</li><li>Python</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">01/2026</span><div><h3>Project R.R.R</h3></div><p>Prototype de jeu vidéo sous Unity.</p><ul class="chips chips--sm"><li>C#</li><li>Unity</li></ul></li>
+          <li class="prow" data-cat="mobile dotnet"><span class="date">08/2025</span><div><h3>Pégase <span class="badge">pro</span></h3></div><p>PGI mobile pour terminaux Zebra (Android), repris et porté seul.</p><ul class="chips chips--sm"><li>.NET MAUI</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">2025</span><div><h3>IRIS</h3></div><p>Plateforme de jeu de rôle avec masterisation en temps réel.</p><ul class="chips chips--sm"><li>TypeScript</li><li>Docker</li></ul></li>
+          <li class="prow" data-cat="legacy dotnet"><span class="date">10/2023</span><div><h3>PGI WMS <span class="badge">pro</span></h3></div><p>Gestion médicale : stock, dossier patient et ordonnances.</p><ul class="chips chips--sm"><li>VB.NET</li><li>XAML</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">2023</span><div><h3>Marvel TVA App</h3></div><p>Interface inspirée de Loki pour explorer la chronologie du MCU.</p><ul class="chips chips--sm"><li>C#</li><li>WPF</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">10/2022</span><div><h3>2GETHER v2</h3><div class="plinks"><a href="https://www.2gether-asso.fr" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/2gether-asso/2gether-asso.fr" target="_blank" rel="noopener">code ↗</a></div></div><p>Refonte totale du site de l'association sur une architecture moderne.</p><ul class="chips chips--sm"><li>Astro</li><li>Vue</li><li>Svelte</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">09/2022</span><div><h3>Astro Landing Page</h3><div class="plinks"><a href="https://github.com/Helldwin/astro-landing-page" target="_blank" rel="noopener">code ↗</a></div></div><p>Landing page réalisée avec Astro.</p><ul class="chips chips--sm"><li>Astro</li></ul></li>
+          <li class="prow" data-cat="dotnet web"><span class="date">2022</span><div><h3>LVNET2021 FW <span class="badge">pro</span></h3></div><p>Gestion de flotte de véhicules et suivi des consommations de carburant.</p><ul class="chips chips--sm"><li>Blazor</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">07/2021</span><div><h3>PointageApp <span class="badge badge--off">annulé</span></h3></div><p>Gestion des flux d'entrées et de sorties en milieu pénitentiaire.</p><ul class="chips chips--sm"><li>WPF</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">06/2021</span><div><h3>SynchroPRODEVAL <span class="badge">pro</span></h3></div><p>Synchronisation et export d'opérations vers les serveurs Mobigreen.</p><ul class="chips chips--sm"><li>C#</li></ul></li>
+          <li class="prow" data-cat="legacy"><span class="date">06/2021</span><div><h3>WFS Integration <span class="badge">pro</span></h3></div><p>Import de données et calcul de taxes pour WFS.</p><ul class="chips chips--sm"><li>VB.NET</li></ul></li>
+          <li class="prow" data-cat="legacy"><span class="date">04/2021</span><div><h3>AppelAuto <span class="badge">pro</span></h3></div><p>Communication cyclique entre applications ALX et automates industriels.</p><ul class="chips chips--sm"><li>VB.NET</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">03/2021</span><div><h3>ClientFTP</h3></div><p>Gestionnaire de transferts sécurisés (FTP, SFTP, FTPS).</p><ul class="chips chips--sm"><li>C#</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">2021</span><div><h3>Gérer Mes Courses</h3></div><p>Gestion de stock domestique et de listes de courses.</p><ul class="chips chips--sm"><li>C#</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">12/2020</span><div><h3>Portfolio</h3><div class="plinks"><a href="https://quentin-helayel.me" target="_blank" rel="noopener" data-live>site ↗</a><a href="https://github.com/Helldwin/quentin-helayel.me" target="_blank" rel="noopener">code ↗</a></div></div><p>Ce site, refait from scratch en 2026.</p><ul class="chips chips--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">12/2020</span><div><h3>Random-3000</h3><div class="plinks"><a href="https://github.com/Helldwin/-FR-Random-3000" target="_blank" rel="noopener">code ↗</a></div></div><p>Application de tirage au sort, avec ou sans fichier texte.</p><ul class="chips chips--sm"><li>C#</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">06/2020</span><div><h3>EcostaffDactyloSender <span class="badge">stage</span></h3></div><p>Envoi sécurisé de fichiers audio pour retranscription.</p><ul class="chips chips--sm"><li>UWP</li></ul></li>
+          <li class="prow" data-cat="web"><span class="date">03/2019</span><div><h3>Waapi <span class="badge">stage</span></h3></div><p>Agrégateur d'activités touristiques et réservations.</p><ul class="chips chips--sm"><li>Symfony</li><li>Angular</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">06/2018</span><div><h3>Estimer Mon Bien <span class="badge">stage</span></h3></div><p>Estimation immobilière selon la localité et la surface.</p><ul class="chips chips--sm"><li>WinForms</li></ul></li>
+          <li class="prow" data-cat="dotnet"><span class="date">02/2018</span><div><h3>Mastermind</h3></div><p>Le jeu Mastermind, réalisé en BTS SIO.</p><ul class="chips chips--sm"><li>WinForms</li></ul></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Activité GitHub ============ -->
+    <section id="activite" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">En ce moment</span>
+            <h2>Activité sur GitHub</h2>
+          </div>
+          <p>Les dépôts sur lesquels j'ai poussé du code récemment, mis à jour automatiquement.</p>
+        </div>
+        <ul class="activity" data-github-activity>
+          <li class="activity-empty">Chargement de l'activité… <a href="https://github.com/Helldwin" target="_blank" rel="noopener">Voir mon profil GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Compétences & formation ============ -->
+    <section id="competences" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Compétences</span>
+            <h2>Stack &amp; formation</h2>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="card">
+            <h3>Compétences techniques</h3>
+            <dl class="skills">
+              <div><dt>.NET &amp; mobile</dt><dd><ul class="chips"><li>C#</li><li>.NET MAUI</li><li>Blazor</li><li>ASP.NET</li><li>WPF</li><li>VB.NET</li><li>XAML / MVVM</li></ul></dd></div>
+              <div><dt>Web</dt><dd><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Angular</li><li>Astro</li><li>Symfony</li><li>PHP</li></ul></dd></div>
+              <div><dt>Autres langages</dt><dd><ul class="chips"><li>Python</li><li>Kotlin</li><li>SQL</li></ul></dd></div>
+              <div><dt>Données &amp; API</dt><dd><ul class="chips"><li>SQL Server</li><li>MySQL</li><li>Oracle</li><li>NoSQL</li><li>REST</li><li>SOAP</li></ul></dd></div>
+              <div><dt>Méthodes &amp; outils</dt><dd><ul class="chips"><li>Git</li><li>Docker</li><li>Linux</li><li>UML</li><li>Merise</li></ul></dd></div>
+            </dl>
+          </div>
+          <div class="card">
+            <h3>Formation &amp; certifications</h3>
+            <ul class="edu">
+              <li><b>Développement .NET MAUI</b><span>juil. 2025</span><p>Certification · Access it · applications multiplateformes iOS, Android, Windows et macOS.</p></li>
+              <li><b>Fondamentaux du marketing numérique</b><span>déc. 2020</span><p>Certification · Google · SEO, SEA.</p></li>
+              <li><b>Licence pro ACPI</b><span>2019 · 2020</span><p>IUT de Montpellier-Sète · Assistant chef de projet informatique · Bac +3.</p></li>
+              <li><b>BTS SIO, option SLAM</b><span>2017 · 2019</span><p>Services informatiques aux organisations, solutions logicielles · Bac +2.</p></li>
+              <li><b>Bac pro SEN</b><span>2014 · 2017</span><p>Systèmes électroniques et numériques · Mention très bien · BEP obtenu en 2016.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <span class="kicker">Contact</span>
+            <h2 data-when="open">Vous recrutez un développeur .NET&nbsp;?</h2>
+            <h2 data-when="employed">Un projet, une question, un échange&nbsp;?</h2>
+            <p>Je réponds rapidement par mail ou sur LinkedIn. Mon CV détaillé est disponible en un clic.</p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn btn--light copy-mail" data-copy="quentin.helayel@laposte.net">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <span>quentin.helayel@laposte.net</span>
+            </button>
+            <a class="btn" href="https://www.linkedin.com/in/quentin-helayel/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="assets/cv/cv-quentin-helayel.pdf" target="_blank" rel="noopener">CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Quentin Helayel</span>
+      <nav aria-label="Liens secondaires">
+        <a href="https://github.com/Helldwin" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/quentin-helayel/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="magic.html">Magie</a>
+      </nav>
+    </div>
   </footer>
-  <!-- #footer end -->
 
-  </div>
-  <!-- #wrapper end -->
-
-  <!-- Go To Top
-      ============================================= -->
-  <div id="gotoTop" class="icon-angle-up"></div>
-
-  <!-- JavaScripts
-      ============================================= -->
-  <script src="js/jquery.js"></script>
-  <script src="js/plugins.min.js"></script>
-
-  <!-- Footer Scripts
-      ============================================= -->
-  <script src="js/functions.js"></script>
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
